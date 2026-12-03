@@ -1,0 +1,15 @@
+{
+  "name": "hop-route-lab",
+  "version": "1.0.0",
+  "description": "Draw a lamp route between two pins",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@turf/helpers": "7.5.1",
+    "@turf/invariant": "7.5.1",
+    "arc": "0.2.0"
+  }
+}
